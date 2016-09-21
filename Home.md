@@ -1,0 +1,1 @@
+Internal FAQ for Core Content
