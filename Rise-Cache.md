@@ -1,4 +1,3 @@
-# Rise Cache
 [Rise Cache](https://github.com/Rise-Vision/rise-cache-v2) stores images and videos used in a Presentation to disk. We do this to prevent files from being downloaded repeatedly from the Server they are hosted on (e.g., Rise Storage), and make those files available offline.
 
 There is no need to manually install Rise Cache as it is bundled with the Rise Vision Installer and auto starts with Rise Player.
